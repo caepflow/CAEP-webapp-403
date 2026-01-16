@@ -1,0 +1,32 @@
+id: 90b5ee4a-a3a7-4bdb-8495-64b10deda161
+type: datasource
+name: NewEntityDatasource
+description: Datasource for managing New Entity
+rootEntity: NewEntity
+mode: ReadWrite
+includeAllFields: true
+allowPersistence: true
+fields:
+- name: invoiceRows
+  type: InvoiceRowEntity
+  isArray: true
+  isOptional: true
+  includeAllFields: true
+  allowPersistence: true
+  fields:
+  - name: product
+    type: ProductEntity
+    isArray: false
+    includeAllFields: false
+    isOptional: true
+    fields:
+    - name: name
+    - name: description
+    - name: store
+      type: storeEntity
+      isArray: true
+      isOptional: true
+      includeAllFields: true
+      allowPersistence: true
+    - name: suggestedPrice
+    - name: availableItems
